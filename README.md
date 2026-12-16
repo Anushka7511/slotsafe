@@ -57,7 +57,6 @@ Set `TEST_MONGO_URI` to use another disposable database.
 - No automated frontend tests
 
 ## AI development experience
-The initial code base, tests and documentation draft were generated with Claude (Anthropic).
 
 ### CodeZero Tasks
 
