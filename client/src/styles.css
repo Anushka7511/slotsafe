@@ -1,0 +1,30 @@
+:root { --ink:#102a32; --brand:#0b6e6e; --bg:#f3f7f7; --card:#fff; --line:#ccdada; --free:#dff5ea; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+header { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; padding:.75rem 1.25rem; background:var(--card); border-bottom:3px solid var(--brand); }
+header strong { font-size:1.3rem; }
+nav { display:flex; gap:1rem; flex:1; }
+nav a { color:var(--ink); text-decoration:none; }
+nav a.active { color:var(--brand); font-weight:700; }
+main { max-width:52rem; margin:0 auto; padding:1.25rem; }
+.login { max-width:24rem; padding-top:12vh; }
+form, label { display:flex; flex-direction:column; gap:.35rem; }
+form { gap:.8rem; margin-bottom:1rem; }
+.filters { display:flex; flex-direction:row; flex-wrap:wrap; gap:1rem; align-items:end; margin-bottom:1rem; }
+input, select, button { font:inherit; padding:.55rem .75rem; border-radius:6px; border:1px solid var(--line); }
+button { background:var(--brand); color:#fff; border-color:var(--brand); cursor:pointer; }
+button.ghost { background:none; color:var(--brand); }
+button:disabled { cursor:default; }
+:focus-visible { outline:3px solid #e0a100; outline-offset:2px; }
+.error, .success { padding:.6rem .8rem; border-radius:6px; background:#fde8e8; color:#8c1c1c; }
+.success { background:var(--free); color:#14573a; }
+ul { list-style:none; padding:0; }
+.board { display:grid; gap:.4rem; }
+.slot { width:100%; display:flex; gap:1.5rem; text-align:left; border-left:8px solid var(--brand); }
+.slot.free { background:var(--free); color:var(--ink); }
+.slot.booked { background:repeating-linear-gradient(45deg,#e6ecec 0 8px,#dbe3e3 8px 16px); color:#43565c; border-color:#8a9da2; }
+.slot.mine { background:var(--brand); color:#fff; }
+.slot.past { background:none; color:#667; border-color:var(--line); }
+.rows li { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.75rem; padding:.75rem; background:var(--card); border-bottom:1px solid var(--line); }
+.rows div:first-child { display:flex; flex-direction:column; }
+.actions { display:flex; gap:.5rem; }
