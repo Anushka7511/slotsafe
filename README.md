@@ -59,11 +59,24 @@ Set `TEST_MONGO_URI` to use another disposable database.
 ## AI development experience
 The initial code base, tests and documentation draft were generated with Claude (Anthropic).
 
-### Code0 tasks
-TODO: fill in only with work you actually did in Code0.
+### CodeZero Tasks
 
-| Task | How Code0 helped | What I verified myself | Outcome |
+| Task | Prompt / Activity | AI Contribution | My Verification / Outcome |
 |---|---|---|---|
-| 1. | | | |
-| 2. | | | |
-| 3. | | | |
+| 1. Repository Architecture Analysis | Analyzed the complete SlotSafe repository, including frontend, backend, database and project structure. | Identified the React + Vite frontend, Node.js + Express backend, MongoDB database, API routes, middleware and data models. | Reviewed the project structure and configuration files to understand the overall MERN architecture and component interactions. |
+| 2. Booking Flow Analysis | Traced the complete booking creation process from the Schedule page to MongoDB. | Explained frontend API calls, JWT authentication, Express middleware, request validation, Mongoose operations and database-level duplicate booking prevention. | Examined `Schedule.jsx`, `api.js`, `bookings.js`, authentication middleware and booking schema to understand the complete request-response lifecycle. |
+| 3. Security and Code Review | Conducted a code review covering API security, authentication, validation, database consistency, frontend handling and performance. | Identified potential vulnerabilities and improvement areas, including JWT storage in localStorage, missing rate limiting, error handling, resource deactivation and input validation. | Reviewed the reported issues against the source code, categorized findings by severity and identified possible improvements without modifying the codebase. |
+
+### Key Learnings
+
+- Understood full-stack application architecture and frontend-backend communication.
+- Learned how JWT authentication and authorization middleware work.
+- Understood REST API request handling and database operations.
+- Learned how MongoDB unique indexes prevent concurrent double bookings.
+- Identified security risks such as XSS-related token theft and insufficient rate limiting.
+- Used AI-assisted code analysis to identify potential bugs and improve code quality.
+
+**Tools Used:** CodeZero, OpenRouter, Git and GitHub.
+
+**Note:** AI-generated findings were treated as suggestions and reviewed against the source code before being considered valid issues.
+
